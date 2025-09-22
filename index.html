@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BuildCorp - Qurilish Kompaniyasi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FF6B35',
+                        secondary: '#2C5282',
+                        accent: '#F7931E',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- Header -->
+    <header class="bg-white shadow-lg fixed w-full z-50">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <i class="fas fa-building text-primary text-3xl mr-3"></i>
+                    <h1 class="text-2xl font-bold text-secondary">BuildCorp</h1>
+                </div>
+                
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-primary transition duration-300">Bosh sahifa</a>
+                    <a href="#about" class="text-gray-700 hover:text-primary transition duration-300">Haqimizda</a>
+                    <a href="#services" class="text-gray-700 hover:text-primary transition duration-300">Xizmatlar</a>
+                    <a href="#projects" class="text-gray-700 hover:text-primary transition duration-300">Loyihalar</a>
+                    <a href="#contact" class="text-gray-700 hover:text-primary transition duration-300">Aloqa</a>
+                </nav>
+                
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-700 focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+            <div class="px-6 py-4 space-y-4">
+                <a href="#home" class="block text-gray-700 hover:text-primary transition duration-300">Bosh sahifa</a>
+                <a href="#about" class="block text-gray-700 hover:text-primary transition duration-300">Haqimizda</a>
+                <a href="#services" class="block text-gray-700 hover:text-primary transition duration-300">Xizmatlar</a>
+                <a href="#projects" class="block text-gray-700 hover:text-primary transition duration-300">Loyihalar</a>
+                <a href="#contact" class="block text-gray-700 hover:text-primary transition duration-300">Aloqa</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-20 bg-gradient-to-br from-secondary via-blue-700 to-blue-900 text-white">
+        <div class="container mx-auto px-6 py-20">
+            <div class="flex flex-col lg:flex-row items-center">
+                <div class="lg:w-1/2 mb-10 lg:mb-0">
+                    <h2 class="text-5xl font-bold mb-6 leading-tight">
+                        Kelajakni <span class="text-accent">Quramiz</span>
+                    </h2>
+                    <p class="text-xl mb-8 leading-relaxed">
+                        20 yillik tajriba bilan zamonaviy va sifatli qurilish xizmatlari. 
+                        Orzularingizni haqiqatga aylantiramiz.
+                    </p>
+                    <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                        <button class="bg-primary hover:bg-orange-600 text-white px-8 py-3 rounded-lg font-semibold transition duration-300 transform hover:scale-105">
+                            <i class="fas fa-phone mr-2"></i>Biz bilan bog'laning
+                        </button>
+                        <button class="bg-transparent border-2 border-white hover:bg-white hover:text-secondary text-white px-8 py-3 rounded-lg font-semibold transition duration-300">
+                            <i class="fas fa-play mr-2"></i>Loyihalarni ko'rish
+                        </button>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 lg:pl-10">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1541976590-713941681591?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
+                             alt="Qurilish" class="rounded-lg shadow-2xl">
+                        <div class="absolute -bottom-6 -left-6 bg-accent text-white p-6 rounded-lg shadow-lg">
+                            <div class="text-center">
+                                <div class="text-3xl font-bold">500+</div>
+                                <div class="text-sm">Tugallangan loyihalar</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-secondary mb-4">Kompaniya haqida</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    BuildCorp - O'zbekistondagi eng yirik qurilish kompaniyalaridan biri. 
+                    Biz zamonaviy texnologiyalar va yuqori sifat bilan ishlashga ixtisoslashganmiz.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="text-center p-6 rounded-lg hover:shadow-lg transition duration-300">
+                    <div class="bg-primary text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-award text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3 text-secondary">20 yillik tajriba</h3>
+                    <p class="text-gray-600">Qurilish sohasida 20 yildan ortiq tajribaga ega professionallar jamoasi</p>
+                </div>
+
+                <div class="text-center p-6 rounded-lg hover:shadow-lg transition duration-300">
+                    <div class="bg-primary text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-users text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3 text-secondary">Malakali jamoa</h3>
+                    <p class="text-gray-600">200 dan ortiq malakali mutaxassis va ishchi kuchiga ega</p>
+                </div>
+
+                <div class="text-center p-6 rounded-lg hover:shadow-lg transition duration-300">
+                    <div class="bg-primary text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-certificate text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3 text-secondary">Sertifikatlar</h3>
+                    <p class="text-gray-600">Xalqaro standartlar bo'yicha barcha kerakli sertifikatlarga ega</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-secondary mb-4">Bizning xizmatlar</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Biz qurilishning barcha bosqichlarida professional xizmatlarni taklif qilamiz
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition duration-300">
+                    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                         alt="Turar joy qurilishi" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-3 text-secondary">Turar joy qurilishi</h3>
+                        <p class="text-gray-600 mb-4">Zamonaviy ko'p qavatli uylar, villa va shaxsiy uylar qurilishi</p>
+                        <a href="#" class="text-primary font-semibold hover:underline">Batafsil <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition duration-300">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                         alt="Tijorat binolari" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-3 text-secondary">Tijorat binolari</h3>
+                        <p class="text-gray-600 mb-4">Ofis binolari, savdo markazlari va sanoat inshootlari</p>
+                        <a href="#" class="text-primary font-semibold hover:underline">Batafsil <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition duration-300">
+                    <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                         alt="Remont va qayta qurish" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-3 text-secondary">Remont va qayta qurish</h3>
+                        <p class="text-gray-600 mb-4">Mavjud binolarni zamonlashtirish va kengaytirish ishlari</p>
+                        <a href="#" class="text-primary font-semibold hover:underline">Batafsil <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition duration-300">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                         alt="Ichki bezak" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-3 text-secondary">Ichki bezak</h3>
+                        <p class="text-gray-600 mb-4">Professional dizayn va ichki bezak xizmatlari</p>
+                        <a href="#" class="text-primary font-semibold hover:underline">Batafsil <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition duration-300">
+                    <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                         alt="Landshaft dizayni" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-3 text-secondary">Landshaft dizayni</h3>
+                        <p class="text-gray-600 mb-4">Bog' va hovli hududlarini bezash va obodonlashtirish</p>
+                        <a href="#" class="text-primary font-semibold hover:underline">Batafsil <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition duration-300">
+                    <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                         alt="Konsalting" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-3 text-secondary">Konsalting</h3>
+                        <p class="text-gray-600 mb-4">Qurilish loyihalari bo'yicha maslahat va yo'l-yo'riq</p>
+                        <a href="#" class="text-primary font-semibold hover:underline">Batafsil <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-secondary mb-4">Loyihalarimiz</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Bizning eng so'nggi va muvaffaqiyatli loyihalarimiz bilan tanishing
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                         alt="Premium Villa" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition duration-300">
+                        <div class="absolute bottom-4 left-4 text-white">
+                            <h3 class="text-xl font-semibold">Premium Villa</h3>
+                            <p class="text-sm">Toshkent, Chilonzor</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1577495508048-b635879837f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                         alt="Ofis majmuasi" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition duration-300">
+                        <div class="absolute bottom-4 left-4 text-white">
+                            <h3 class="text-xl font-semibold">Ofis majmuasi</h3>
+                            <p class="text-sm">Toshkent, Shayxontohur</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                         alt="Turar joy majmuasi" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition duration-300">
+                        <div class="absolute bottom-4 left-4 text-white">
+                            <h3 class="text-xl font-semibold">Turar joy majmuasi</h3>
+                            <p class="text-sm">Toshkent, Yunusobod</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <button class="bg-primary hover:bg-orange-600 text-white px-8 py-3 rounded-lg font-semibold transition duration-300">
+                    Barcha loyihalarni ko'rish
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="py-20 bg-secondary text-white">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-4xl font-bold text-accent mb-2">500+</div>
+                    <div class="text-lg">Tugallangan loyihalar</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-accent mb-2">20+</div>
+                    <div class="text-lg">Yillik tajriba</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-accent mb-2">200+</div>
+                    <div class="text-lg">Xodimlar soni</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-accent mb-2">100%</div>
+                    <div class="text-lg">Mijozlar memnuniyati</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-secondary mb-4">Mijozlar fikri</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Bizning mijozlarimiz BuildCorp haqida qanday fikrda
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" 
+                             alt="Mijoz" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold text-secondary">Aziz Karimov</h4>
+                            <p class="text-gray-600 text-sm">Biznesmen</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">
+                        "BuildCorp bilan ishlash - bu haqiqiy zavq. Ular vaqtida va sifatli ishni amalga oshiradilar. 
+                        Mening ofis binami orzuimdan ham go'zal bo'lib chiqdi."
+                    </p>
+                    <div class="flex text-accent mt-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" 
+                             alt="Mijoz" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold text-secondary">Dilnoza Tosheva</h4>
+                            <p class="text-gray-600 text-sm">Uy egasi</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">
+                        "Uyimizni qayta qurishda BuildCorp jamoasi ajoyib ishladilar. 
+                        Har bir tafsilotga e'tibor berishdi va natija ajoyib bo'ldi."
+                    </p>
+                    <div class="flex text-accent mt-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" 
+                             alt="Mijoz" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold text-secondary">Bobur Rahimov</h4>
+                            <p class="text-gray-600 text-sm">Loyiha menejeri</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">
+                        "Professional yondashuv va yuqori sifat - BuildCorp kompaniyasining asosiy xususiyatlari. 
+                        Ularni barcha do'stlarimga tavsiya qilaman."
+                    </p>
+                    <div class="flex text-accent mt-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-secondary mb-4">Biz bilan bog'laning</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Loyihangizni muhokama qilish uchun biz bilan bog'laning. Biz sizga eng yaxshi yechimni taklif qilamiz.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div>
+                    <div class="space-y-8">
+                        <div class="flex items-start">
+                            <div class="bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-secondary mb-2">Manzil</h3>
+                                <p class="text-gray-600">
+                                    Toshkent shahar, Yunusobod tumani,<br>
+                                    Amir Temur ko'chasi, 1-uy
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-secondary mb-2">Telefon</h3>
+                                <p class="text-gray-600">
+                                    +998 90 123 45 67<br>
+                                    +998 71 123 45 67
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-secondary mb-2">Email</h3>
+                                <p class="text-gray-600">
+                                    info@buildcorp.uz<br>
+                                    sales@buildcorp.uz
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-secondary mb-2">Ish vaqti</h3>
+                                <p class="text-gray-600">
+                                    Dushanba - Juma: 9:00 - 18:00<br>
+                                    Shanba: 9:00 - 15:00
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 p-8 rounded-lg">
+                    <form class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Ism</label>
+                            <input type="text" id="name" name="name" 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                        </div>
+
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                            <input type="email" id="email" name="email" 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                        </div>
+
+                        <div>
+                            <label for="phone" class="block text-sm font-medium text-gray-700 mb-2">Telefon</label>
+                            <input type="tel" id="phone" name="phone" 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                        </div>
+
+                        <div>
+                            <label for="service" class="block text-sm font-medium text-gray-700 mb-2">Xizmat turi</label>
+                            <select id="service" name="service" 
+                                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                                <option>Xizmat turini tanlang</option>
+                                <option>Turar joy qurilishi</option>
+                                <option>Tijorat binolari</option>
+                                <option>Remont va qayta qurish</option>
+                                <option>Ichki bezak</option>
+                                <option>Landshaft dizayni</option>
+                                <option>Konsalting</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-2">Xabar</label>
+                            <textarea id="message" name="message" rows="4" 
+                                      class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent"></textarea>
+                        </div>
+
+                        <button type="submit" 
+                                class="w-full bg-primary hover:bg-orange-600 text-white px-6 py-3 rounded-lg font-semibold transition duration-300">
+                            <i class="fas fa-paper-plane mr-2"></i>Xabar yuborish
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-building text-primary text-2xl mr-3"></i>
+                        <h3 class="text-xl font-bold">BuildCorp</h3>
+                    </div>
+                    <p class="text-gray-400 mb-4">
+                        O'zbekistondagi eng ishonchli qurilish kompaniyasi. 
+                        Kelajakni birga quramiz.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-primary transition duration-300">
+                            <i class="fab fa-facebook-f text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-primary transition duration-300">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-primary transition duration-300">
+                            <i class="fab fa-telegram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-primary transition duration-300">
+                            <i class="fab fa-youtube text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Xizmatlar</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-primary transition duration-300">Turar joy qurilishi</a></li>
+                        <li><a href="#" class="hover:text-primary transition duration-300">Tijorat binolari</a></li>
+                        <li><a href="#" class="hover:text-primary transition duration-300">Remont va qayta qurish</a></li>
+                        <li><a href="#" class="hover:text-primary transition duration-300">Ichki bezak</a></li>
+                        <li><a href="#" class="hover:text-primary transition duration-300">Landshaft dizayni</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Kompaniya</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-primary transition duration-300">Haqimizda</a></li>
+                        <li><a href="#" class="hover:text-primary transition duration-300">Jamoa</a></li>
+                        <li><a href="#" class="hover:text-primary transition duration-300">Karyera</a></li>
+                        <li><a href="#" class="hover:text-primary transition duration-300">Yangiliklar</a></li>
+                        <li><a href="#" class="hover:text-primary transition duration-300">Bog'lanish</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Aloqa</h3>
+                    <div class="space-y-3 text-gray-400">
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt mr-3 text-primary"></i>
+                            <span>Toshkent, Yunusobod tumani</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-phone mr-3 text-primary"></i>
+                            <span>+998 90 123 45 67</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope mr-3 text-primary"></i>
+                            <span>info@buildcorp.uz</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 BuildCorp. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="fixed bottom-6 right-6 bg-primary text-white p-3 rounded-full shadow-lg opacity-0 invisible transition-all duration-300 hover:bg-orange-600">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+
+        // Back to top button
+        const backToTopBtn = document.getElementById('back-to-top');
+
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopBtn.classList.remove('opacity-0', 'invisible');
+                backToTopBtn.classList.add('opacity-100', 'visible');
+            } else {
+                backToTopBtn.classList.add('opacity-0', 'invisible');
+                backToTopBtn.classList.remove('opacity-100', 'visible');
+            }
+        });
+
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Form submission
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Xabaringiz yuborildi! Tez orada siz bilan bog\'lanamiz.');
+        });
+
+        // Add active class to navigation on scroll
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('nav a[href^="#"]');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= (sectionTop - 200)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('text-primary', 'font-semibold');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('text-primary', 'font-semibold');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
